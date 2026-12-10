@@ -1,35 +1,76 @@
-<details align="right">
-  <summary><b>🇧🇷 Ler em Português</b></summary>
-  <br>
-  <p align="left">
-    Meu nome é Sávio Monteiro dos Santos, tenho 21 anos e sou estudante de Sistemas de Informação na Universidade Federal do Acre (UFAC). Sou um entusiasta da área de tecnologia e busco vivenciar esse ecossistema na prática, participando ativamente de eventos competitivos e de aprendizado, como maratonas de programação e hackatons. Atualmente, participo como discente e bolsista do Web Academy, programa de formação da Motorola para Desenvolvedores Full Stack. Meu objetivo é continuar evoluindo como desenvolvedor e contribuir com soluções que unam qualidade, organização e aprendizado constante.
-  </p>
+# Sávio Monteiro dos Santos
+
+**Desenvolvedor Web Full Stack** · Estudante de Sistemas de Informação na **UFAC**<br>
+Rio Branco, Acre, Brasil · **Aberto a oportunidades** de estágio e posições júnior
+
+Desenvolvo aplicações web do planejamento à implementação, com interesse em interfaces, APIs e integração de serviços. Também tenho experiência prática em suporte de TI e atendimento a usuários.
+
+[LinkedIn](https://www.linkedin.com/in/s%C3%A1vio-monteiro-9b30b0335) · [E-mail](mailto:saviomonteiro2005@gmail.com) · [Repositórios](https://github.com/savio-msantos)
+
+## Experiência
+
+### Codara · Cofundador e Desenvolvedor Web Full Stack | 2026–atual
+
+Atuo na concepção e implementação de sites, landing pages e soluções digitais, participando do planejamento, desenvolvimento de interfaces e integração de funcionalidades. A Codara é um estúdio de desenvolvimento web e experiências digitais.
+
+### Universidade Federal do Acre (UFAC) · Estagiário de TI | out/2025–mai/2026
+
+- Prestei suporte técnico a usuários, diagnosticando problemas de rede, software, impressoras e estações de trabalho.
+- Instalei e configurei computadores e equipamentos multimídia nos setores da universidade.
+- Apoiei a abertura e o acompanhamento de processos no Sistema Eletrônico de Informações (SEI), no âmbito do Programa de Gestão e Desempenho (PGD).
+
+### SESI — Serviço Social da Indústria · Estagiário de TI | abr/2025–out/2025
+
+- Prestei suporte de hardware e software e auxiliei usuários na resolução de incidentes do dia a dia.
+- Organizei, conferi e inseri dados em sistemas internos.
+- Dei apoio técnico durante cursos, auxiliando instrutores e alunos no uso dos recursos tecnológicos.
+
+## Projetos em destaque
+
+### [Hacktoberfest — Assistente climático](https://github.com/savio-msantos/Hacktoberfest)
+
+Projeto em equipe apresentado em evento de desenvolvimento. Aplicação para apoiar o planejamento de deslocamentos e turnos de trabalho com informações meteorológicas e de rota. Interface em **React e TypeScript** e API em **Python/FastAPI**, com integração a serviços de previsão e rotas.
+
+### Levino · Plataforma web para o contexto esportivo
+
+Projeto desenvolvido durante a formação Web Academy. Solução voltada a clubes e atletas, com acompanhamento de informações e questionários de bem-estar. Atuei como **Scrum Master no primeiro sprint** e participei do desenvolvimento do projeto.
+
+### [Codara](https://github.com/savio-msantos/Codara-tech)
+
+Estúdio de soluções web. Trabalho em projetos digitais, da organização inicial à implementação de interfaces e funcionalidades.
+
+## Formação
+
+- **Bacharelado em Sistemas de Informação** — Universidade Federal do Acre (UFAC), em andamento.
+- **Capacitação em Desenvolvimento Web Full Stack — 300 horas** — Web Academy, iniciativa com UFAC, Motorola, Flextronics e Fundape; concluída em 2026.
+
+## Competências
+
+- **Frontend:** HTML, CSS, JavaScript, TypeScript, React e Angular.
+- **Backend, APIs e dados:** Python, FastAPI, Java, Spring Boot, APIs REST e MySQL.
+- **Qualidade e testes:** Selenium, Postman e JUnit.
+- **Ferramentas:** Git, GitHub e Docker.
+- **IA aplicada:** integração de LLMs e orquestração de sistemas multiagente.
+- **Experiência adicional:** suporte técnico, diagnóstico de hardware e software e atendimento a usuários.
+
+## Cursos e atividades
+
+<details>
+<summary>Ver cursos, oficinas e atividades complementares</summary>
+
+- **HTML, CSS e JavaScript** — Fundação Bradesco, 2026.
+- **Visão Computacional em Python** — Universidade Federal do Acre (UFAC), 2025.
+- **Introdução à Programação com Scratch e Python** — participante de curso, 20 h, 2024.
+- **IV Workshop de Pesquisas do PPGCC** — ouvinte, 8 h, 2024.
+- **I Semana Acadêmica de Sistemas de Informação** — participante de minicurso/oficina (8 h no total) e ouvinte (6 h), 2024.
+- **Inglês instrumental para alunos do IFAC: conhecendo as classes de palavras** — 30 h, 2023.
+- **Internet das Coisas (IoT) para a Indústria 4.0** — 20 h, 2023.
+
 </details>
 
-### Full Stack Developer
+## Contato
 
-My name is Sávio Monteiro dos Santos, I am 20 years old, and I am an Information Systems student at the Federal University of Acre (UFAC). I am a technology enthusiast who seeks to experience this ecosystem in practice, actively participating in competitive and learning events, such as programming marathons. Currently, I participate as an instructor at Web Academy, a Motorola training program for Full Stack Developers. My goal is to continue evolving as a developer and contribute with solutions that combine quality, organization, and constant learning.
+Busco oportunidades para contribuir com desenvolvimento web e continuar evoluindo em projetos de software.
 
-#
-
-<img align="right" alt="" height="190px" src="./src/edgerunners.gif">
-
-<h3 align="left">Where to find me:</h3>
-
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:saviomonteiro2005@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/sávio-monteiro-9b30b0335)
-[![Instagram](https://img.shields.io/badge/-Instagram-000?style=for-the-badge&logo=instagram&logoColor=F1F1F1&color:FFF)](https://www.instagram.com/savio_ms.13/)
-
----
-
-### 💻 Technologies in Development (Current Focus: Front-end)
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40" style="padding-right: 10px;"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40" style="padding-right: 10px;"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" style="padding-right: 10px;"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" style="padding-right: 10px;"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40" style="padding-right: 10px;"/>
-</p>
-
----
+**E-mail:** [saviomonteiro2005@gmail.com](mailto:saviomonteiro2005@gmail.com)<br>
+**LinkedIn:** [linkedin.com/in/sávio-monteiro-9b30b0335](https://www.linkedin.com/in/s%C3%A1vio-monteiro-9b30b0335)
